@@ -1,0 +1,14 @@
+#include "cosmos.dtsi"
+
+/ {
+    kscan0: kscan0 {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+};
+
+&physical_layout_cosmos {
+    kscan = <&kscan0>;
+};
