@@ -56,6 +56,7 @@
         };
 
         numbers {
+            display-name = "Numbers";
             bindings = <
 &trans  &trans              &trans      &trans              &trans  &trans  &kp BACKSLASH  &kp N7  &kp N8  &kp N9  &trans  &trans
 &trans  &kp LC(LEFT_SHIFT)  &swap_back  &swap               &trans  &trans  &kp N0         &kp N4  &kp N5  &kp N6  &trans  &trans
@@ -66,6 +67,7 @@
         };
 
         navigation {
+            display-name = "Navigate";
             bindings = <
 &trans  &trans  &trans    &trans         &trans          &kp SQT    &kp PG_UP      &kp PG_UP  &kp PAGE_DOWN  &trans      &trans  &trans
 &trans  &trans  &trans    &kp PG_UP      &kp MINUS       &kp TAB    &kp BACKSPACE  &kp LEFT   &kp RIGHT      &kp DELETE  &trans  &trans
@@ -76,6 +78,7 @@
         };
 
         system {
+            display-name = "System";
             bindings = <
 &kp LC(LA(DEL))  &trans  &trans  &trans  &trans  &bt BT_CLR_ALL  &bt BT_CLR_ALL  &trans  &trans  &trans  &trans  &trans
 &trans           &trans  &trans  &trans  &trans  &sys_reset      &sys_reset      &trans  &trans  &trans  &trans  &trans
