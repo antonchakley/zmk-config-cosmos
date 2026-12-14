@@ -8,6 +8,8 @@ manifest:
     # See https://docs.zephyrproject.org/3.2.0/develop/west/manifest.html#projects
     - name: dhruvinsh
       url-base: https://github.com/dhruvinsh
+    - name: carrefinho                           
+      url-base: https://github.com/carrefinho     
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -15,5 +17,8 @@ manifest:
     - name: zmk-tri-state
       remote: dhruvinsh
       revision: main
+    - name: prospector-zmk-module              
+      remote: carrefinho                  
+      revision: main            
   self:
     path: config
